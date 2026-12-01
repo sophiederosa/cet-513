@@ -16,8 +16,10 @@ from ortools.constraint_solver import pywrapcp
 # USER PARAMETERS
 # ----------------------------------
 
-DEPOT_LAT = 47.6101
-DEPOT_LON = -122.3365
+DEPOT_LAT = 47.564278
+DEPOT_LON = -122.337214
+
+
 
 NUM_VEHICLES = 3
 VEHICLE_CAPACITY = 60
@@ -25,6 +27,8 @@ VEHICLE_CAPACITY = 60
 DEPOT_INDEX = 0
 
 OSRM_URL = "http://localhost:5001"
+
+METERS_TO_MILES = 0.000621371
 
 # ----------------------------------
 # COMMAND LINE ARGUMENTS
@@ -418,8 +422,6 @@ solution = routing.SolveWithParameters(
 # ----------------------------------
 # REPORT RESULTS
 # ----------------------------------
-
-METERS_TO_MILES = 0.000621371
 
 if solution:
 
